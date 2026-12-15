@@ -11,8 +11,8 @@ whole gram a 1g kitchen scale can weigh.
 import os
 
 ENTRY = """La Vie at the Kitchen Table — 100g, whole grams only
-Original inspired-by blend from public notes. Need: 100ml dark bottle, 1g kitchen scale, funnel, 80g perfumer's alcohol; fragrance oils (blackcurrant, pear, iris, praline, vanilla, tonka), jasmine, orange-blossom and patchouli oils.
-Weigh into bottle, base first: praline 3g, vanilla 2g, patchouli 1g, tonka bean 2g. Heart: iris 2g, jasmine 3g, orange blossom 3g. Top last: blackcurrant 2g, pear 2g. Oils 20g + alcohol 80g = 100g at 20%. Cap, shake 1 minute.
+Original inspired-by blend from public notes. Need: 150ml dark bottle, 1g kitchen scale, funnel; fragrance oils (blackcurrant, pear, iris, praline, vanilla, tonka), jasmine, orange-blossom and patchouli oils, perfumer's alcohol.
+Weigh into bottle, base first: praline 3g, vanilla 2g, patchouli 1g, tonka bean 2g. Heart: iris 2g, jasmine 3g, orange blossom 3g. Top last: blackcurrant 2g, pear 2g. Pour in 80g alcohol: oils 20g + 80g = 100g at 20%. Cap, shake 1 minute.
 Macerate 14 days cool/dark, shake daily week 1; blotter days 7 and 14 — ready when praline-vanilla softens yet pear sparkles. Two sprays wear top, heart, then base in that order. Too sweet? Next batch praline 2g, iris 3g.
 Patch-test inner elbow; wait 24 hours before wearing."""
 
